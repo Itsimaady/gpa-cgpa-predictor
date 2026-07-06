@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GPA & CGPA Predictor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🎓 GPA & CGPA Predictor</h1>
+
+    <div class="card">
+
+        <h2>Semester GPA Calculator</h2>
+
+        <div id="subjectContainer"></div>
+
+        <button id="addSubject">Add Subject</button>
+        <button id="calculateGPA">Calculate GPA</button>
+
+        <h3 id="gpaResult"></h3>
+
+    </div>
+
+    <div class="card">
+
+        <h2>CGPA Calculator</h2>
+
+        <input
+            type="number"
+            id="semesterGPA"
+            placeholder="Enter Semester GPA">
+
+        <button id="addSemester">
+            Add Semester
+        </button>
+
+        <button id="calculateCGPA">
+            Calculate CGPA
+        </button>
+
+        <h3 id="cgpaResult"></h3>
+
+    </div>
+
+    <div class="card">
+
+        <h2>What-If CGPA Predictor</h2>
+
+        <input
+            type="number"
+            id="currentCGPA"
+            placeholder="Current CGPA">
+
+        <input
+            type="number"
+            id="completedSems"
+            placeholder="Completed Semesters">
+
+        <input
+            type="number"
+            id="futureSems"
+            placeholder="Remaining Semesters">
+
+        <input
+            type="number"
+            id="futureGPA"
+            placeholder="Expected Future GPA">
+
+        <button id="predict">
+            Predict Final CGPA
+        </button>
+
+        <h3 id="prediction"></h3>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
